@@ -1,0 +1,83 @@
+html<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YUBU KIRIZA - 25/EDS/BU/R/0029</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif}
+  body{background:#000;color:#fff}
+  .top{padding:20px 15px;text-align:center;font-size:26px;line-height:1.4;font-weight:bold}
+  .box{max-width:600px;margin:0 auto;padding:0 12px}
+  .photo-box{background:#000;border-radius:10px;padding:12px}
+  .photo-box img{width:100%;height:420px;object-fit:cover;border-radius:10px;display:none}
+  .photo-box img.active{display:block}
+  .btns{display:flex;gap:12px;margin-top:12px}
+  .btns button{flex:1;background:#fff;color:#000;border:none;padding:14px;border-radius:8px;font-size:18px;cursor:pointer}
+  .card{background:#000;border:1px solid #333;border-radius:10px;padding:22px;margin-top:15px}
+  .card h3{font-size:26px;margin-bottom:14px}
+  .card p{font-size:19px;line-height:1.7}
+  .card a{color:#4da3ff}
+  .card ul{list-style:disc;margin-left:22px;font-size:19px;line-height:1.8}
+  .card ul a{color:#4da3ff}
+  .footer{background:#000;text-align:center;font-style:italic;font-size:18px;padding:20px;border-top:1px solid #333;margin-top:20px}
+</style>
+</head>
+<body>
+
+<div class="top">
+  YUBU KIRIZA<br>
+  -25/EDS/BU/R/0029<br>
+26SEM/BU/EXAM3318
+</div>
+
+<div class="box">
+  <div class="photo-box">
+    <img src="photo1.jpg" class="active" alt="Photo 1">
+    <img src="photo2.jpg" alt="Photo 2">
+    <div class="btns">
+      <button onclick="change(1)">Next Image</button>
+      <button onclick="change(-1)">Previous Image</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>MY details</h3>
+    <p>Name: YUBU KIRIZA</p>
+    <p>Reg No: 25/EDS/BU/R/0029</p>
+    <p>Exam No:<br>26sem/bu/exam3318</p>
+    <p>Email:<br><a href="yubukiriza@gmail.com">EDIT-YOUR-EMAIL</a></p>
+    <p>Phone: <a href="tel:0706478418">EDIT-YOUR-PHONE</a></p>
+    <p>GitHub username:<br><a href="https://github.com/yubukiriza0029">yubukiriza0029</a></p>
+  </div>
+
+  <div class="card">
+    <h3>Personal Website Links:</h3>
+    <ul>
+        
+      <li><a href="https://yubukiriza0029.github.io/YUBU-KIRIZA/">mid-sems</a></li>
+      <li><a href="https://yubukiriza0029.github.io/yubu-kiriza-25-eds-bu-r-0029/">FINAL EXAM</a></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Organisational Website Link:</h3>
+    <ul>
+      <li><a href="">EDIT-YOUR-ORG-NAME</a></li>
+    </ul>
+  </div>
+</div>
+
+<div class="footer">Footer: designed by YUBU KIRIZA</div>
+
+<script>
+let i=0;
+const imgs=document.querySelectorAll('.photo-box img');
+function change(n){
+  imgs[i].classList.remove('active');
+  i=(i+n+imgs.length)%imgs.length;
+  imgs[i].classList.add('active');
+}
+</script>
+</body>
+</html>
